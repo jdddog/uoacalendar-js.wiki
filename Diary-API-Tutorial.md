@@ -1,4 +1,7 @@
 ### Contents:
+[[TOC]]
+
+
 1. [Environment Setup](#subpages)
 1. [Getting your API Token](#subpages)
 1. [Creating Calendars](#subpages)
