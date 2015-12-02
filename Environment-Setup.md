@@ -25,15 +25,8 @@ Usage: npm <command>
 
 ...
 ```
-
-#### Install WebStorm
-
-
- 1. Download and install [Node.js]()
-## 2. Download and install [WebStorm](https://www.jetbrains.com/webstorm/)
-## 3. Install the [Jetbrains IDE support plugin](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji?hl=en) for Chrome
-## 4. Download and install [GitHub Desktop](https://desktop.github.com/)
-## 5. Add git.exe to your PATH
+#### Install Git
+You can download GitHub Desktop from https://desktop.github.com/. If you are using Windows, once installed you will need to add git.exe to your path. If using a Mac skip to testing if the git shell works below.
 
 git.exe is located on the following path: C:\Users\{user name}\AppData\Local\GitHub\PortableGit_{random chars}\bin This path differs based on your user name and the name of the PortableGit folder.
 
@@ -42,7 +35,21 @@ git.exe is located on the following path: C:\Users\{user name}\AppData\Local\Git
 3. Under _System Varaibles_, double click _Path_.
 4. Append the git.exe path to _Variable value_. Make sure to add a semi colon before the git.exe path.
 
-You may need to restart your computer before completing the next steps.
+You should now be able to run the git shell from the command line:
+
+```bash
+C:\Users\user>git
+usage: git [--version] [--help] [-C <path>] [-c name=value]
+...
+```
+
+#### Install Git
+
+
+#### Install WebStorm
+Throughout this tutorial we will be using [WebStorm](https://www.jetbrains.com/webstorm/), a JavaScript IDE because it enables you to run and debug web applications easily. It is free for students; to get your student licence visit this page https://www.jetbrains.com/student/. To download WebStorm visit this page https://www.jetbrains.com/webstorm/.
+
+Once you have downloaded and installed WebStorm, you will need to install the Jetbrains IDE Support plugin for Google Chrome. Install it from [here](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji?hl=en).
 
 ## 6. Fork and clone uoa-diary-api-examples
 
