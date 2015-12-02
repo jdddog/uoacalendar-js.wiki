@@ -14,15 +14,12 @@ Node.js is a JavaScript runtime that ships with the package manager npm, which w
 ```bash
 C:\Users\user>node -h
 Usage: node [options] [ -e script | script.js ] [arguments]
-       node debug script.js [arguments]
 ...
 ```
 
 ```bash
 C:\Users\user>npm
-
 Usage: npm <command>
-
 ...
 ```
 #### Install Git
