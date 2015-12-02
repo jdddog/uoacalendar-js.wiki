@@ -8,7 +8,7 @@
 
 ### Installing dependencies
 
-Before diving into learning the uoa-diary-api you should setup your environment, explained in this section.
+Before diving into the uoa-diary-api you should setup your environment, explained in this section.
 
 #### Install Node.js
 Node.js is a JavaScript runtime that ships with the package manager npm, which we will be using to install JavaScript dependencies. You can install Node.js from https://nodejs.org/download/. Once Node.js is installed you should be able to access node and npm from the terminal:
