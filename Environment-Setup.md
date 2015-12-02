@@ -9,7 +9,7 @@ This page describes how to setup your environment for using the uoa-diary-api.
 ### Installing dependencies
 
 #### Install Node.js
-Node.js is a JavaScript runtime that ships with the package manager npm, which we will be using to install JavaScript dependencies. You can install Node.js from https://nodejs.org/download/. Once Node.js is installed you should be able to access node from the terminal:
+Node.js is a JavaScript runtime that ships with the package manager npm, which we will be using to install JavaScript dependencies. You can install Node.js from https://nodejs.org/download/. Once Node.js is installed you should be able to access node and npm from the terminal:
 
 ```bash
 C:\Users\user>node -h
@@ -17,6 +17,16 @@ Usage: node [options] [ -e script | script.js ] [arguments]
        node debug script.js [arguments]
 ...
 ```
+
+```bash
+C:\Users\user>npm
+
+Usage: npm <command>
+
+...
+```
+
+#### Install WebStorm
 
 
  1. Download and install [Node.js]()
