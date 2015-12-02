@@ -48,23 +48,20 @@ Clone the uoa-diary-api-examples repository that is stored on GitHub using GitHu
 ```bash
 git clone https://github.com/UoA-CompSci/uoa-diary-api-examples.git
 ```
-
-
 #### Install WebStorm
 Throughout this tutorial we will be using [WebStorm](https://www.jetbrains.com/webstorm/), a JavaScript IDE because it enables you to run and debug web applications easily. It is free for students; to get your student licence visit this page https://www.jetbrains.com/student/. To download WebStorm visit this page https://www.jetbrains.com/webstorm/.
 
 Once you have downloaded and installed WebStorm, you will need to install the Jetbrains IDE Support plugin for Google Chrome. Install it from [here](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji?hl=en).
 
-## 6. Fork and clone uoa-diary-api-examples
+#### Open and configure project in WebStorm.
+To open the project in WebStorm, click File -> Open and open the root folder of your project, in this case uoa-diary-api-examples.
 
-We are now going to fork the uoa-diary-api-examples project so that you can make changes to it and commit them back to your own project if you wish.
+We now need to download the projects dependencies using the package manager npm. To do so, open a terminal in the root of the project directory; this can be done in WebStorm by hovering over the button in the bottom corner and clicking terminal.
 
-1. Navigate to the following GitHub project: github.com/jdddog/uoa-diary-api-examples
-2. Click Fork (top right corner of the screen)
-3. Click Clone in Desktop
-4. Choose a folder to clone the project and click OK. You should now see uoa-diary-api-examples in the list of projects to the left.
+The dependencies for the project are specified in the file bower.json and the developlemt specific dependencies are specified in package.json. To install the JavaScript dependencies run the following command:
 
-## 7. Open uoa-diary-examples in WebStorm.
-To open a project in WebStorm, click File -> Open and open the root folder of your project, in this case uoa-diary-api-examples.
+```bash
+npm install
+```
 
-## 8. 
+To test that everything is working, right click index.html and click Run index.html.
