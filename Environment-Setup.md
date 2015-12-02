@@ -64,4 +64,8 @@ The dependencies for the project are specified in the file bower.json and the de
 npm install
 ```
 
-To test that everything is working, right click index.html and click Run index.html.
+To test that everything is working, right click index.html and click Run index.html. This should open a webpage in Google Chrome displaying the following:
+
+If the following error pops up:
+
+Then open Google Chrome, right click the JetBrains IDE Support plugin icon, click options and make sure the port is to the same value as in the error message.
