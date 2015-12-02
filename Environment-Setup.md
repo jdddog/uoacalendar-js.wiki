@@ -4,9 +4,11 @@
 
 # Diary API Tutorial
 
-This page describes how to setup your environment for using the uoa-diary-api.
+
 
 ### Installing dependencies
+
+Before diving into learning the uoa-diary-api you should setup your environment, explained in this section.
 
 #### Install Node.js
 Node.js is a JavaScript runtime that ships with the package manager npm, which we will be using to install JavaScript dependencies. You can install Node.js from https://nodejs.org/download/. Once Node.js is installed you should be able to access node and npm from the terminal:
@@ -40,7 +42,12 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 ...
 ```
 
-#### Install Git
+#### Clone project
+Clone the uoa-diary-api-examples repository that is stored on GitHub using GitHub for Windows, or the terminal:
+
+```bash
+git clone https://github.com/UoA-CompSci/uoa-diary-api-examples.git
+```
 
 
 #### Install WebStorm
