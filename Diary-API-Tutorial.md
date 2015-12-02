@@ -1,10 +1,10 @@
 ### Contents:
 1. [Environment Setup](#subpages)
-1. [Test](#subpages)
+1. [Getting your API Token](#subpages)
+1. [Creating Calendars](#subpages)
+1. [Creating Events](#subpages)
 
 # Diary API Tutorial
-
-
 
 ### Installing dependencies
 
